@@ -1,0 +1,49 @@
+{
+    "name": "libadm",
+    "version": "1.0.0",
+    "description": "ADM (BW64) sound renderer",
+    "filters": [
+        "admdec"
+    ],
+    "help": "This filter renders in stereo the WAV, RF64 and BW64 files that describe their channels with the Audio Definition Model (ITU-R BS.2076): moving objects, loudspeaker beds and sound fields, as ITU-R BS.2127 says. A WAV file without description is mixed from its loudspeakers.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/libadm",
+    "filter_source": {
+        "admdec": "dec_adm.c"
+    },
+    "extension": {
+        "bw64": "audio"
+    },
+    "Format": [
+        "ADM",
+        "BW64",
+        "Audio Definition Model"
+    ],
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "ITU-R recommendations; libadm and libear are Apache-2.0, with its patent grant",
+        "checked": "2026-12-26"
+    }
+}
